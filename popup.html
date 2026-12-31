@@ -1,0 +1,25 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Pinned Tab Sync</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { width: 300px; margin: 0; padding: 14px 16px; font: 13px/1.45 system-ui, sans-serif; }
+  h1 { font-size: 14px; margin: 0 0 8px; }
+  h2 { font-size: 12px; margin: 14px 0 4px; opacity: .7; font-weight: 600; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { padding: 3px 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  p { margin: 6px 0 0; }
+  small { opacity: .7; }
+  #error { color: #b3261e; color: light-dark(#b3261e, #f2b8b5); }
+</style>
+<h1 id="count"></h1>
+<ul id="pins"></ul>
+<h2>Computers sharing this list</h2>
+<ul id="devices"></ul>
+<p id="alone" hidden><small>Only this computer so far. If the extension is on another one too, check on both that Chrome is signed in to the same account, with Extensions switched on in Settings, You and Google.</small></p>
+<div id="skippedBox" hidden>
+  <h2>Pinned here only</h2>
+  <ul id="skipped"></ul>
+</div>
+<p id="error" role="alert"></p>
+<script type="module" src="popup.js"></script>
