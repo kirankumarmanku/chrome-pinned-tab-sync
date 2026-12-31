@@ -1,0 +1,8 @@
+{
+  "name": "chrome-pinned-tab-sync",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/sync.test.mjs"
+  }
+}
