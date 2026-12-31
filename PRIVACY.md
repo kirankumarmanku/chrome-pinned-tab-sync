@@ -48,4 +48,4 @@ If a future version of the extension handles data differently, this policy will 
 
 ## Contact
 
-Questions about this policy or the extension: [REPLACE WITH SUPPORT EMAIL BEFORE PUBLISHING]
+Questions about this policy or the extension: mankukirankumar+pinned-tab@gmail.com
